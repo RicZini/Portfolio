@@ -10,7 +10,7 @@ export const SITE = {
    *  language's strings while keeping their own date format. */
   locale: 'en',
   /** Site name — used in the header brand, <title>, and og:site_name. */
-  title: 'Riccardo Zini | Analog Electronics & IC Design Engineer',
+  title: 'Riccardo Zini | RF & Analog Electronics Engineer',
   /** Default meta description for pages that don't set their own. */
   description: 'A portfolio to showcase my work.',
   /** Description of the RSS feed at /rss.xml. */
